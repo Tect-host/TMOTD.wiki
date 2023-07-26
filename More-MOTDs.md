@@ -1,0 +1,1 @@
+To add more MOTDs you have to go to the `config.yml` file, copy and paste the motd2 code and change the name to motd3, then modify the 2 lines, then in the motd_list add motd3 and run the `/motd reload` command on the server and you have another motd.
