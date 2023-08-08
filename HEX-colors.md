@@ -1,1 +1,1 @@
-To use HEX colors you have to use the default format, i.e. the &#(code), to make gradients you need a page like [this](https://hex.tect.host/) to do it quickly.
+To use HEX colors you have to use the default format, i.e. the &x&c&0&3&a&f&e, to make gradients you need a page like [this](https://hex.tect.host/) to do it quickly.
